@@ -8,6 +8,8 @@ The code lives here. Each tool shows its work: stated assumptions, tested arithm
 
 ## Open-source tools
 
+**[Portfolio Fieldwork](https://github.com/erickdronski/portfolio-fieldwork)** gives you four assignments to try with an agent. Edit a repair-café interview, measure a handoff desk’s workload, review a festival app, or design a read-only API tool. Each includes the source material and a worked answer. [Browse the resource library](https://erickdronski.com/resources) · [Connect your agent](https://erickdronski.com/ask)
+
 **[marketing-engineering](https://github.com/erickdronski/marketing-engineering)** takes a small team from campaign brief to approved copy. A second workflow traces website inquiries to booked estimates. [Read a campaign review](https://github.com/erickdronski/marketing-engineering/blob/main/docs/consulting/content-campaign-review.md) · [Build a follow-up worklist](https://github.com/erickdronski/marketing-engineering/tree/main/recipes/lead-handoff)
 
 **[gtm-skills](https://github.com/erickdronski/gtm-skills)** models ROI, payback, and net present value. Its support automation example shows which assumption could reverse the investment decision. [Explore the business case](https://github.com/erickdronski/gtm-skills#see-it-work) · [Download the example report (HTML)](https://github.com/erickdronski/gtm-skills/releases/download/v0.4.3/northwind-value-case.html)
