@@ -8,43 +8,11 @@ The code lives here. Each tool shows its work: stated assumptions, tested arithm
 
 ## Open-source tools
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/erickdronski/fn7"><b>fn/7</b></a><br>
-      A marketplace in development for people and AI agents to discover skills, code, and templates from independent creators.<br>
-      <sub><a href="https://github.com/erickdronski/fn7/tree/main/docs/storefront-preview">Preview the storefront</a> · <a href="https://github.com/erickdronski/fn7/blob/e93a2309b8553f638c2eba657326054dbfa1ca8b/README.md#run-it">Run it locally</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/erickdronski/gtm-skills"><b>gtm-skills</b></a><br>
-      Build and share a business case that shows which assumption could change the decision. The Python toolkit also handles account scoring, pricing, market sizing, and pipeline math.<br>
-      <sub><a href="https://github.com/erickdronski/gtm-skills#see-it-work">Worked example</a> · Standalone CLI and Claude Code plugin</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/erickdronski/marketing-engineering"><b>marketing-engineering</b></a><br>
-      Helps small marketing teams review campaign drafts and see which website inquiries became booked estimates.<br>
-      <sub><a href="https://github.com/erickdronski/marketing-engineering/blob/v0.1.1/recipes/lead-handoff/README.md">Turn two exports into a follow-up worklist</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/erickdronski/agentsmith"><b>agentsmith</b></a><br>
-      Generates <code>AGENTS.md</code> from a repository’s code, configuration, and Git history. Each generated rule includes its evidence on request. Its CI check catches contradictions, such as instructions that ask for a missing script.<br>
-      <sub><a href="https://github.com/erickdronski/agentsmith#drift-detection">Drift detection</a> · <a href="https://github.com/erickdronski/agentsmith#evidence-and-limits">Evidence and limits</a> · Local CLI, no LLM</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/erickdronski/contexttest"><b>contexttest</b></a><br>
-      A/B tests whether a change to coding-agent instructions actually helps, with paired runs in isolated worktrees and a reproducible report.<br>
-      <sub><a href="https://github.com/erickdronski/contexttest-findings">Published experiments</a>, including a failed prediction and a retraction</sub>
-    </td>
-  </tr>
-</table>
+**[marketing-engineering](https://github.com/erickdronski/marketing-engineering)** takes a small team from campaign brief to approved copy. A second workflow traces website inquiries to booked estimates. [Read a campaign review](https://github.com/erickdronski/marketing-engineering/blob/main/docs/consulting/content-campaign-review.md) · [Build a follow-up worklist](https://github.com/erickdronski/marketing-engineering/tree/main/recipes/lead-handoff)
+
+**[gtm-skills](https://github.com/erickdronski/gtm-skills)** models ROI, payback, and net present value. Its support automation example shows which assumption could reverse the investment decision. [Explore the business case](https://github.com/erickdronski/gtm-skills#see-it-work) · [Download the example report (HTML)](https://github.com/erickdronski/gtm-skills/releases/download/v0.4.3/northwind-value-case.html)
+
+I also build developer tools. [AgentSmith](https://github.com/erickdronski/agentsmith) checks repository instructions for drift. [ContextTest](https://github.com/erickdronski/contexttest) tests instruction changes in paired runs and publishes the [experiment results](https://github.com/erickdronski/contexttest-findings).
 
 ## Shipped apps
 
